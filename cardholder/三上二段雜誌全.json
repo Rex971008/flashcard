@@ -1,0 +1,870 @@
+[
+  {
+    "english": "capsule",
+    "chinese": "n. 膠囊"
+  },
+  {
+    "english": "catastrophe",
+    "chinese": "n. 大災難"
+  },
+  {
+    "english": "pedestrian",
+    "chinese": "n. 行人"
+  },
+  {
+    "english": "orderly",
+    "chinese": "adj. 整齊的；井然有序的"
+  },
+  {
+    "english": "haunting",
+    "chinese": "adj. 令人難忘的；縈繞心頭的"
+  },
+  {
+    "english": "cavity",
+    "chinese": "n. 洞；空穴；腔"
+  },
+  {
+    "english": "posture",
+    "chinese": "n. 姿勢；儀態"
+  },
+  {
+    "english": "cling",
+    "chinese": "vi. 抓緊；依附"
+  },
+  {
+    "english": "belongings",
+    "chinese": "n. 擁有物；行李"
+  },
+  {
+    "english": "concentration",
+    "chinese": "n. 專注力；集中"
+  },
+  {
+    "english": "recite",
+    "chinese": "v. 背誦；朗誦"
+  },
+  {
+    "english": "temptation",
+    "chinese": "n. 誘惑；引誘"
+  },
+  {
+    "english": "session",
+    "chinese": "n. （一段）時間；（一次）課程、活動"
+  },
+  {
+    "english": "fragile",
+    "chinese": "adj. 脆弱的；易受影響的"
+  },
+  {
+    "english": "essentially",
+    "chinese": "adv. 基本上；實際上"
+  },
+  {
+    "english": "beneficial",
+    "chinese": "adj. 有益的"
+  },
+  {
+    "english": "productive",
+    "chinese": "adj. 有成效的；多產的"
+  },
+  {
+    "english": "adjust",
+    "chinese": "v. 調整；適應"
+  },
+  {
+    "english": "graceful",
+    "chinese": "adj. 優雅的；優美的"
+  },
+  {
+    "english": "costume",
+    "chinese": "n. 服裝；戲服"
+  },
+  {
+    "english": "foundation",
+    "chinese": "n. 基底；基礎"
+  },
+  {
+    "english": "garment",
+    "chinese": "n. 衣服"
+  },
+  {
+    "english": "prevail",
+    "chinese": "v. 盛行；佔上風"
+  },
+  {
+    "english": "transformation",
+    "chinese": "n. 轉變；改頭換面"
+  },
+  {
+    "english": "nobility",
+    "chinese": "n. 貴族"
+  },
+  {
+    "english": "pronounced",
+    "chinese": "adj. 明顯的；顯著的"
+  },
+  {
+    "english": "contrast",
+    "chinese": "n. 對比；差異"
+  },
+  {
+    "english": "comprise",
+    "chinese": "v. 由……構成；包含"
+  },
+  {
+    "english": "differ",
+    "chinese": "v. 不同；有差別"
+  },
+  {
+    "english": "signify",
+    "chinese": "v. 表示；意味"
+  },
+  {
+    "english": "correspond",
+    "chinese": "v. 符合；通信"
+  },
+  {
+    "english": "philosophy",
+    "chinese": "n. 哲理；哲學"
+  },
+  {
+    "english": "forbid",
+    "chinese": "v. 禁止（forbid-forbade-forbidden）"
+  },
+  {
+    "english": "royalty",
+    "chinese": "n. 皇室"
+  },
+  {
+    "english": "gown",
+    "chinese": "n. 禮服"
+  },
+  {
+    "english": "render",
+    "chinese": "v. 使成為"
+  },
+  {
+    "english": "code",
+    "chinese": "n. 密碼；代碼；規範"
+  },
+  {
+    "english": "consume",
+    "chinese": "vt. 吃喝；消費；消耗"
+  },
+  {
+    "english": "conventional",
+    "chinese": "adj. 傳統的；常規的"
+  },
+  {
+    "english": "confine",
+    "chinese": "vt. 限制；局限；監禁"
+  },
+  {
+    "english": "access",
+    "chinese": "n. 使用權利；接近的機會；途徑"
+  },
+  {
+    "english": "ban",
+    "chinese": "vt. 禁止"
+  },
+  {
+    "english": "alliance",
+    "chinese": "n. 聯盟；結盟"
+  },
+  {
+    "english": "progressively",
+    "chinese": "adv. 逐漸地"
+  },
+  {
+    "english": "welfare",
+    "chinese": "n. 福利；幸福"
+  },
+  {
+    "english": "conduct",
+    "chinese": "v. 進行；實施"
+  },
+  {
+    "english": "research",
+    "chinese": "n. 研究；調查"
+  },
+  {
+    "english": "chaos",
+    "chinese": "n. 混亂"
+  },
+  {
+    "english": "cripple",
+    "chinese": "vt. 癱瘓；削弱"
+  },
+  {
+    "english": "equipment",
+    "chinese": "n. 設備；器材"
+  },
+  {
+    "english": "provision",
+    "chinese": "n. 糧食（恆用複數）；供給；供應量"
+  },
+  {
+    "english": "sustain",
+    "chinese": "vt. 維持；供養；承受"
+  },
+  {
+    "english": "rescue",
+    "chinese": "n. 救援 & vt. 救援；營救"
+  },
+  {
+    "english": "tackle",
+    "chinese": "vt. 處理；對付"
+  },
+  {
+    "english": "satellite",
+    "chinese": "n. 人造衛星"
+  },
+  {
+    "english": "evidence",
+    "chinese": "n. 證據；證明"
+  },
+  {
+    "english": "prospect",
+    "chinese": "n. 可能性"
+  },
+  {
+    "english": "scramble",
+    "chinese": "v. 爭搶；倉促行動；攀爬"
+  },
+  {
+    "english": "mechanics",
+    "chinese": "n. 力學"
+  },
+  {
+    "english": "hesitation",
+    "chinese": "n. 猶豫"
+  },
+  {
+    "english": "orbit",
+    "chinese": "n. （天體的）運行軌道"
+  },
+  {
+    "english": "tense",
+    "chinese": "adj. 緊張的；緊繃的"
+  },
+  {
+    "english": "drift",
+    "chinese": "vi. 漂流；飄"
+  },
+  {
+    "english": "software",
+    "chinese": "n. 軟體"
+  },
+  {
+    "english": "adapt",
+    "chinese": "v. 改編；調整；適應"
+  },
+  {
+    "english": "endure",
+    "chinese": "v. 忍受；持續存在"
+  },
+  {
+    "english": "disaster",
+    "chinese": "n. 災難；禍患"
+  },
+  {
+    "english": "surrender",
+    "chinese": "v. 投降"
+  },
+  {
+    "english": "despair",
+    "chinese": "n. 絕望"
+  },
+  {
+    "english": "agency",
+    "chinese": "n. 政府機構；代理機構"
+  },
+  {
+    "english": "critical",
+    "chinese": "adj. 關鍵性的；重要的"
+  },
+  {
+    "english": "collective",
+    "chinese": "adj. 集體的；共同的"
+  },
+  {
+    "english": "theory",
+    "chinese": "n. 理論；學說"
+  },
+  {
+    "english": "copper",
+    "chinese": "n. 銅；銅製品；銅板"
+  },
+  {
+    "english": "solid",
+    "chinese": "adj. 有根據的；可靠的"
+  },
+  {
+    "english": "seize",
+    "chinese": "vt. 抓住；奪取"
+  },
+  {
+    "english": "arrest",
+    "chinese": "vt. 逮捕；阻止"
+  },
+  {
+    "english": "fast-paced",
+    "chinese": "adj. 快節奏的"
+  },
+  {
+    "english": "disrespectful",
+    "chinese": "adj. 不尊重的；無禮的"
+  },
+  {
+    "english": "collector",
+    "chinese": "n. 收藏家；收集者"
+  },
+  {
+    "english": "shatter",
+    "chinese": "v. 打破；粉碎；使破裂"
+  },
+  {
+    "english": "illustrator",
+    "chinese": "n. 插畫家"
+  },
+  {
+    "english": "astonishing",
+    "chinese": "adj. 驚人的；令人震驚的"
+  },
+  {
+    "english": "cardboard",
+    "chinese": "n. 硬紙板"
+  },
+  {
+    "english": "establish",
+    "chinese": "vt. 建立；創立"
+  },
+  {
+    "english": "tournament",
+    "chinese": "n. 錦標賽"
+  },
+  {
+    "english": "thriving",
+    "chinese": "adj. 興盛的；蓬勃發展的"
+  },
+  {
+    "english": "boom",
+    "chinese": "n. 繁榮；快速增長"
+  },
+  {
+    "english": "fetch",
+    "chinese": "v. 賣得（某價格）；拿來"
+  },
+  {
+    "english": "scratch",
+    "chinese": "n. 刮痕；擦傷"
+  },
+  {
+    "english": "virtual",
+    "chinese": "adj. 實質上的；幾乎等同於"
+  },
+  {
+    "english": "passionate",
+    "chinese": "adj. 熱情的"
+  },
+  {
+    "english": "franchise",
+    "chinese": "n. （電影、遊戲等的）系列作品；系列品牌；連鎖加盟"
+  },
+  {
+    "english": "convention",
+    "chinese": "n. 大會；展覽會"
+  },
+  {
+    "english": "sentiment",
+    "chinese": "n. 看法；情感"
+  },
+  {
+    "english": "elsewhere",
+    "chinese": "adv. 在別處"
+  },
+  {
+    "english": "entrepreneur",
+    "chinese": "n. 企業家；創業者"
+  },
+  {
+    "english": "enormous",
+    "chinese": "adj. 巨大的；龐大的"
+  },
+  {
+    "english": "vital",
+    "chinese": "adj. 極重要的；不可或缺的"
+  },
+  {
+    "english": "collapse",
+    "chinese": "n. 崩潰；瓦解"
+  },
+  {
+    "english": "marine",
+    "chinese": "adj. 海洋的；海生的"
+  },
+  {
+    "english": "literature",
+    "chinese": "n. 文學；文學作品"
+  },
+  {
+    "english": "tension",
+    "chinese": "n. 緊張關係；緊張局勢"
+  },
+  {
+    "english": "colonial",
+    "chinese": "adj. 殖民的；殖民地的"
+  },
+  {
+    "english": "blur",
+    "chinese": "v. （使）變模糊"
+  },
+  {
+    "english": "milestone",
+    "chinese": "n. 里程碑；重大事件"
+  },
+  {
+    "english": "whereas",
+    "chinese": "conj. 然而；儘管"
+  },
+  {
+    "english": "exceed",
+    "chinese": "v. 超過；超出"
+  },
+  {
+    "english": "accuracy",
+    "chinese": "n. 準確；精確"
+  },
+  {
+    "english": "athletic",
+    "chinese": "adj. 體育的；體格健壯的；擅長運動的"
+  },
+  {
+    "english": "backyard",
+    "chinese": "n. 後院"
+  },
+  {
+    "english": "championship",
+    "chinese": "n. 錦標賽；冠軍地位"
+  },
+  {
+    "english": "embrace",
+    "chinese": "v. 擁抱；欣然接受"
+  },
+  {
+    "english": "competition",
+    "chinese": "n. 競賽；競爭"
+  },
+  {
+    "english": "derive",
+    "chinese": "v. 起源於；獲得"
+  },
+  {
+    "english": "dodge",
+    "chinese": "n. 閃避；逃避"
+  },
+  {
+    "english": "foam",
+    "chinese": "n. 泡棉；泡沫"
+  },
+  {
+    "english": "flexible",
+    "chinese": "adj. 有彈性的；靈活的"
+  },
+  {
+    "english": "discomfort",
+    "chinese": "n. 不舒服；不適"
+  },
+  {
+    "english": "regardless of",
+    "chinese": "不管……；不顧……"
+  },
+  {
+    "english": "opponent",
+    "chinese": "n. 對手；反對者"
+  },
+  {
+    "english": "retreat",
+    "chinese": "v. 退回；撤退"
+  },
+  {
+    "english": "curve",
+    "chinese": "v. 彎曲"
+  },
+  {
+    "english": "unpredictable",
+    "chinese": "adj. 不可預測的"
+  },
+  {
+    "english": "ritual",
+    "chinese": "n. 儀式；典禮"
+  },
+  {
+    "english": "creation",
+    "chinese": "n. 創造物；創作"
+  },
+  {
+    "english": "coincidence",
+    "chinese": "n. 巧合"
+  },
+  {
+    "english": "miniature",
+    "chinese": "adj. 微型的；小型的"
+  },
+  {
+    "english": "minimal",
+    "chinese": "adj. 最低限度的；極少的"
+  },
+  {
+    "english": "vessel",
+    "chinese": "n. 管；容器；船"
+  },
+  {
+    "english": "solar",
+    "chinese": "adj. 太陽的；利用太陽能的"
+  },
+  {
+    "english": "compactly",
+    "chinese": "adv. 緊密地；緊湊地"
+  },
+  {
+    "english": "merely",
+    "chinese": "adv. 僅僅；只是"
+  },
+  {
+    "english": "academy",
+    "chinese": "n. 學院；研究院"
+  },
+  {
+    "english": "qualify",
+    "chinese": "v. 有資格；稱得上；合格"
+  },
+  {
+    "english": "nomination",
+    "chinese": "n. 提名；入圍"
+  },
+  {
+    "english": "comparable",
+    "chinese": "adj. 類似的；相當的"
+  },
+  {
+    "english": "contention",
+    "chinese": "n. 爭論；主張"
+  },
+  {
+    "english": "boundary",
+    "chinese": "n. 邊界；界線"
+  },
+  {
+    "english": "framework",
+    "chinese": "n. 框架；體系；架構"
+  },
+  {
+    "english": "definitive",
+    "chinese": "adj. 最終的；決定性的；最完全的"
+  },
+  {
+    "english": "intensify",
+    "chinese": "v. 加劇；強化"
+  },
+  {
+    "english": "grim",
+    "chinese": "adj. 令人沮喪的；令人擔憂的"
+  },
+  {
+    "english": "habitat",
+    "chinese": "n. 棲息地"
+  },
+  {
+    "english": "coastline",
+    "chinese": "n. 海岸線"
+  },
+  {
+    "english": "intervention",
+    "chinese": "n. 干預；介入"
+  },
+  {
+    "english": "prolong",
+    "chinese": "vt. 延長；拖延"
+  },
+  {
+    "english": "subscriber",
+    "chinese": "n. 訂閱者；用戶"
+  },
+  {
+    "english": "cautionary",
+    "chinese": "adj. 警告的；勸告的"
+  },
+  {
+    "english": "consensus",
+    "chinese": "n. 共識；一致意見"
+  },
+  {
+    "english": "mounting",
+    "chinese": "adj. 增加的；加劇的"
+  },
+  {
+    "english": "symptom",
+    "chinese": "n. 症狀；徵兆"
+  },
+  {
+    "english": "fluid",
+    "chinese": "n. 液體；流質"
+  },
+  {
+    "english": "prescribe",
+    "chinese": "vt. 開（藥）；囑咐（療法）"
+  },
+  {
+    "english": "medication",
+    "chinese": "n. 藥物"
+  },
+  {
+    "english": "certificate",
+    "chinese": "n. 證明；證書"
+  },
+  {
+    "english": "appointment",
+    "chinese": "n. 預約"
+  },
+  {
+    "english": "prevention",
+    "chinese": "n. 預防；阻止"
+  },
+  {
+    "english": "measure",
+    "chinese": "n. 方法；措施"
+  },
+  {
+    "english": "transmission",
+    "chinese": "n. 傳播；傳遞"
+  },
+  {
+    "english": "notify",
+    "chinese": "vt. （正式）通知；告知"
+  },
+  {
+    "english": "consecutive",
+    "chinese": "adj. 連續的"
+  },
+  {
+    "english": "voluntary",
+    "chinese": "adj. 自願的"
+  },
+  {
+    "english": "amusing",
+    "chinese": "adj. 有趣的；好笑的"
+  },
+  {
+    "english": "issue",
+    "chinese": "n. 問題；議題"
+  },
+  {
+    "english": "toll",
+    "chinese": "n. 傷亡；損失；傷害"
+  },
+  {
+    "english": "preventable",
+    "chinese": "adj. 可預防的"
+  },
+  {
+    "english": "secure",
+    "chinese": "adj. 安全的；牢固的"
+  },
+  {
+    "english": "dignity",
+    "chinese": "n. 尊嚴；自尊"
+  },
+  {
+    "english": "economic",
+    "chinese": "adj. 經濟的"
+  },
+  {
+    "english": "accessible",
+    "chinese": "adj. 可接近、使用或取得的"
+  },
+  {
+    "english": "urgent",
+    "chinese": "adj. 緊急的；迫切的"
+  },
+  {
+    "english": "recommend",
+    "chinese": "vt. 建議；推薦"
+  },
+  {
+    "english": "adequate",
+    "chinese": "adj. 充足的；足夠的"
+  },
+  {
+    "english": "physical",
+    "chinese": "adj. 身體的；體能的"
+  },
+  {
+    "english": "hostile",
+    "chinese": "adj. 懷有敵意的"
+  },
+  {
+    "english": "demand",
+    "chinese": "vt. 要求；需要"
+  },
+  {
+    "english": "behavior",
+    "chinese": "n. 行為；舉止"
+  },
+  {
+    "english": "exhaustion",
+    "chinese": "n. 精疲力竭"
+  },
+  {
+    "english": "strain",
+    "chinese": "n. 壓力；負擔"
+  },
+  {
+    "english": "neutral",
+    "chinese": "adj. 中立的"
+  },
+  {
+    "english": "remedy",
+    "chinese": "n. 療法；藥物"
+  },
+  {
+    "english": "ceremony",
+    "chinese": "n. 典禮；儀式"
+  },
+  {
+    "english": "invaluable",
+    "chinese": "adj. 極寶貴的；無價的"
+  },
+  {
+    "english": "status",
+    "chinese": "n. 地位；身分"
+  },
+  {
+    "english": "evident",
+    "chinese": "adj. 明顯的"
+  },
+  {
+    "english": "renowned",
+    "chinese": "adj. 著名的；享負盛名的"
+  },
+  {
+    "english": "resident",
+    "chinese": "n. 居民"
+  },
+  {
+    "english": "faithfully",
+    "chinese": "adv. 忠實地；如實地"
+  },
+  {
+    "english": "countless",
+    "chinese": "adj. 無數的"
+  },
+  {
+    "english": "substantially",
+    "chinese": "adv. 大幅地；相當多地"
+  },
+  {
+    "english": "combat",
+    "chinese": "vt. 對抗；防止"
+  },
+  {
+    "english": "supreme",
+    "chinese": "adj. 最高的；最優良的"
+  },
+  {
+    "english": "obtain",
+    "chinese": "vt. 獲得；取得"
+  },
+  {
+    "english": "undergo",
+    "chinese": "vt. 經歷；接受"
+  },
+  {
+    "english": "subject",
+    "chinese": "vt. 使遭受；使接受"
+  },
+  {
+    "english": "eliminate",
+    "chinese": "vt. 消除；去除"
+  },
+  {
+    "english": "consumer",
+    "chinese": "n. 消費者"
+  },
+  {
+    "english": "solely",
+    "chinese": "adv. 僅僅；完全"
+  },
+  {
+    "english": "interruption",
+    "chinese": "n. 打斷；干擾"
+  },
+  {
+    "english": "unprecedented",
+    "chinese": "adj. 無先例的；空前的"
+  },
+  {
+    "english": "blessing",
+    "chinese": "n. 喜事；祝福"
+  },
+  {
+    "english": "nightmare",
+    "chinese": "n. 惡夢"
+  },
+  {
+    "english": "funeral",
+    "chinese": "n. 葬禮；喪禮"
+  },
+  {
+    "english": "resume",
+    "chinese": "v. 重新開始；繼續"
+  },
+  {
+    "english": "obstacle",
+    "chinese": "n. 障礙；阻礙"
+  },
+  {
+    "english": "mysteriously",
+    "chinese": "adv. 神秘地"
+  },
+  {
+    "english": "penetrate",
+    "chinese": "v. 深深影響；穿透；滲透"
+  },
+  {
+    "english": "merge",
+    "chinese": "v. （使）融合；（使）合併"
+  },
+  {
+    "english": "institution",
+    "chinese": "n. 社會機構；組織"
+  },
+  {
+    "english": "ultimately",
+    "chinese": "adv. 最終；終究"
+  },
+  {
+    "english": "humanity",
+    "chinese": "n. 人（類）；人性"
+  },
+  {
+    "english": "compassionate",
+    "chinese": "adj. 有同情心的；慈悲的"
+  },
+  {
+    "english": "expose",
+    "chinese": "vt. 揭露；使暴露"
+  },
+  {
+    "english": "indulge",
+    "chinese": "v. （使）沉溺於；放縱"
+  },
+  {
+    "english": "attachment",
+    "chinese": "n. 喜愛；依戀"
+  },
+  {
+    "english": "mortality",
+    "chinese": "n. 死亡；死亡率"
+  }
+]
