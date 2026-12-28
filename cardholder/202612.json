@@ -1,0 +1,638 @@
+[
+  {
+    "english": "witness",
+    "chinese": "v. 目睹；見證"
+  },
+  {
+    "english": "nickname",
+    "chinese": "vt. 給……起綽號"
+  },
+  {
+    "english": "feather",
+    "chinese": "n. 羽毛"
+  },
+  {
+    "english": "consequently",
+    "chinese": "adv. 因此；結果"
+  },
+  {
+    "english": "resist",
+    "chinese": "v. 抵抗；阻擋"
+  },
+  {
+    "english": "twig",
+    "chinese": "n. 細枝；嫩枝"
+  },
+  {
+    "english": "glimpse",
+    "chinese": "n. 瞥見；一瞥"
+  },
+  {
+    "english": "professional",
+    "chinese": "adj. 專業的；職業的 & n. 專業人士"
+  },
+  {
+    "english": "face off",
+    "chinese": "對抗；交鋒"
+  },
+  {
+    "english": "globe",
+    "chinese": "n. 球體；球狀物"
+  },
+  {
+    "english": "arena",
+    "chinese": "n. 體育場；競技場"
+  },
+  {
+    "english": "coordination",
+    "chinese": "n. 協調（能力）"
+  },
+  {
+    "english": "execute",
+    "chinese": "vt. 執行；實施"
+  },
+  {
+    "english": "communication",
+    "chinese": "n. 溝通"
+  },
+  {
+    "english": "outcome",
+    "chinese": "n. 結果"
+  },
+  {
+    "english": "defeat",
+    "chinese": "n. 失敗；落敗"
+  },
+  {
+    "english": "vast",
+    "chinese": "adj. 大量的；廣大的"
+  },
+  {
+    "english": "commentator",
+    "chinese": "n. 評論員；解說員"
+  },
+  {
+    "english": "statistic",
+    "chinese": "n. 統計數據（常用複數）"
+  },
+  {
+    "english": "venue",
+    "chinese": "n. 場地；舉辦地點"
+  },
+  {
+    "english": "institutional",
+    "chinese": "adj. 機構的；制度的"
+  },
+  {
+    "english": "sponsorship",
+    "chinese": "n. 贊助"
+  },
+  {
+    "english": "hardware",
+    "chinese": "n. 硬體"
+  },
+  {
+    "english": "gear",
+    "chinese": "n. 設備；裝備"
+  },
+  {
+    "english": "controversial",
+    "chinese": "adj. 有爭議的；引起爭議的"
+  },
+  {
+    "english": "copyright",
+    "chinese": "n. 版權；著作權"
+  },
+  {
+    "english": "plot",
+    "chinese": "n. （故事）情節"
+  },
+  {
+    "english": "summarize",
+    "chinese": "v. 概括；總結"
+  },
+  {
+    "english": "commentary",
+    "chinese": "n. 評論；解說"
+  },
+  {
+    "english": "content",
+    "chinese": "n. 內容"
+  },
+  {
+    "english": "council",
+    "chinese": "n. 議會；委員會"
+  },
+  {
+    "english": "lobby",
+    "chinese": "v. 遊說"
+  },
+  {
+    "english": "expire",
+    "chinese": "vi. 到期"
+  },
+  {
+    "english": "emission",
+    "chinese": "n. 排放量（常用複數形）"
+  },
+  {
+    "english": "bonus",
+    "chinese": "n. 獎金；紅利"
+  },
+  {
+    "english": "subscription",
+    "chinese": "n. 訂閱（費）"
+  },
+  {
+    "english": "donate",
+    "chinese": "v. 捐贈；捐獻"
+  },
+  {
+    "english": "guilt",
+    "chinese": "n. 內疚；犯罪"
+  },
+  {
+    "english": "attach",
+    "chinese": "v. 使附著；貼上"
+  },
+  {
+    "english": "recognition",
+    "chinese": "n. 認可；認出；表彰"
+  },
+  {
+    "english": "anonymous",
+    "chinese": "adj. 匿名的"
+  },
+  {
+    "english": "competitive",
+    "chinese": "adj. 競爭激烈的；有競爭力的"
+  },
+  {
+    "english": "reward",
+    "chinese": "v. 獎賞；酬謝"
+  },
+  {
+    "english": "snatch",
+    "chinese": "vt. 搶奪；抓住"
+  },
+  {
+    "english": "mischief",
+    "chinese": "n. 調皮；惡作劇"
+  },
+  {
+    "english": "species",
+    "chinese": "n. 物種（單複數同形）"
+  },
+  {
+    "english": "poke",
+    "chinese": "v. 戳；刺；露出"
+  },
+  {
+    "english": "abruptly",
+    "chinese": "adv. 突然地；魯莽地"
+  },
+  {
+    "english": "startle",
+    "chinese": "v. 驚嚇；嚇一跳"
+  },
+  {
+    "english": "giggle",
+    "chinese": "n. 咯咯笑；傻笑"
+  },
+  {
+    "english": "tickle",
+    "chinese": "v. 使……發癢；使高興"
+  },
+  {
+    "english": "comprehend",
+    "chinese": "vt. 理解；領悟"
+  },
+  {
+    "english": "household",
+    "chinese": "adj. 家庭的；家用的"
+  },
+  {
+    "english": "keen",
+    "chinese": "adj. 熱切的"
+  },
+  {
+    "english": "stimulate",
+    "chinese": "v. 刺激；激勵"
+  },
+  {
+    "english": "formula",
+    "chinese": "n. 配方"
+  },
+  {
+    "english": "relocate",
+    "chinese": "v. 搬遷；重新安置"
+  },
+  {
+    "english": "persuasive",
+    "chinese": "adj. 有說服力的"
+  },
+  {
+    "english": "attentive",
+    "chinese": "adj. 注意的；專心的"
+  },
+  {
+    "english": "convert",
+    "chinese": "v. 轉換"
+  },
+  {
+    "english": "expertise",
+    "chinese": "n. 專門知識；專業技術"
+  },
+  {
+    "english": "sensitivity",
+    "chinese": "n. 敏感（度）"
+  },
+  {
+    "english": "basin",
+    "chinese": "n. 洗臉盆"
+  },
+  {
+    "english": "lean",
+    "chinese": "v. 傾斜；倚靠"
+  },
+  {
+    "english": "innovation",
+    "chinese": "n. 創新（的事物）"
+  },
+  {
+    "english": "enterprise",
+    "chinese": "n. 企業"
+  },
+  {
+    "english": "retail",
+    "chinese": "n. 零售"
+  },
+  {
+    "english": "disadvantaged",
+    "chinese": "adj. 貧困的；弱勢的"
+  },
+  {
+    "english": "realistic",
+    "chinese": "adj. 實際的；務實的"
+  },
+  {
+    "english": "legacy",
+    "chinese": "n. （歷史）遺產；留給後人的東西"
+  },
+  {
+    "english": "disposal",
+    "chinese": "n. 處理；清除"
+  },
+  {
+    "english": "renewable",
+    "chinese": "adj. 可再生的；可更新的"
+  },
+  {
+    "english": "absorption",
+    "chinese": "n. 吸收；吸收作用"
+  },
+  {
+    "english": "residential",
+    "chinese": "adj. 住宅的；居住的"
+  },
+  {
+    "english": "discard",
+    "chinese": "vt. 丟棄；拋棄"
+  },
+  {
+    "english": "divert",
+    "chinese": "vt. 改變用途；使轉向"
+  },
+  {
+    "english": "incorporate",
+    "chinese": "vt. 納入；包含"
+  },
+  {
+    "english": "constraint",
+    "chinese": "n. 限制；約束"
+  },
+  {
+    "english": "coordinated",
+    "chinese": "adj. 協調的；相互配合的"
+  },
+  {
+    "english": "resign",
+    "chinese": "v. 辭職"
+  },
+  {
+    "english": "consult",
+    "chinese": "v. 商量；請教；諮詢"
+  },
+  {
+    "english": "relevant",
+    "chinese": "adj. 相關的"
+  },
+  {
+    "english": "successor",
+    "chinese": "n. 接替者；繼任者"
+  },
+  {
+    "english": "tremendously",
+    "chinese": "adv. 非常；極其"
+  },
+  {
+    "english": "initiate",
+    "chinese": "vt. 開始；發起"
+  },
+  {
+    "english": "boost",
+    "chinese": "vt. 提升；增加；促進"
+  },
+  {
+    "english": "satisfaction",
+    "chinese": "n. 滿意；滿意度"
+  },
+  {
+    "english": "ensure",
+    "chinese": "vt. 確保；保證"
+  },
+  {
+    "english": "departure",
+    "chinese": "n. 離開；出發"
+  },
+  {
+    "english": "cooperation",
+    "chinese": "n. 合作；配合"
+  },
+  {
+    "english": "appreciation",
+    "chinese": "n. 感謝；欣賞"
+  },
+  {
+    "english": "sensation",
+    "chinese": "n. 引起轟動的人事物；感覺；知覺"
+  },
+  {
+    "english": "spark",
+    "chinese": "v. 引起；導致"
+  },
+  {
+    "english": "reassurance",
+    "chinese": "n. 安慰；安心"
+  },
+  {
+    "english": "imaginative",
+    "chinese": "adj. 富有想像力的"
+  },
+  {
+    "english": "inspiration",
+    "chinese": "n. 靈感；啟發"
+  },
+  {
+    "english": "series",
+    "chinese": "n. 系列；一連串"
+  },
+  {
+    "english": "beloved",
+    "chinese": "adj. 深受喜愛的；心愛的"
+  },
+  {
+    "english": "delight",
+    "chinese": "vt. 使高興；使愉快"
+  },
+  {
+    "english": "mercy",
+    "chinese": "n. 慈悲；憐憫"
+  },
+  {
+    "english": "crystal",
+    "chinese": "n. 晶體；水晶"
+  },
+  {
+    "english": "molecule",
+    "chinese": "n. 分子"
+  },
+  {
+    "english": "back up",
+    "chinese": "支持；證實；備份"
+  },
+  {
+    "english": "tumble",
+    "chinese": "vi. 滾下；墜落；跌倒"
+  },
+  {
+    "english": "variation",
+    "chinese": "n. 變化；變動"
+  },
+  {
+    "english": "alter",
+    "chinese": "v. 改變"
+  },
+  {
+    "english": "photography",
+    "chinese": "n. 攝影"
+  },
+  {
+    "english": "microscope",
+    "chinese": "n. 顯微鏡"
+  },
+  {
+    "english": "cease",
+    "chinese": "v. 停止"
+  },
+  {
+    "english": "juvenile",
+    "chinese": "adj. 少年的；年幼的 & n. （尤指未達法定年齡的）少年"
+  },
+  {
+    "english": "compensation",
+    "chinese": "n. 補償；彌補"
+  },
+  {
+    "english": "verdict",
+    "chinese": "n. 裁決；裁定"
+  },
+  {
+    "english": "presume",
+    "chinese": "v. 推測；認定"
+  },
+  {
+    "english": "prohibit",
+    "chinese": "vt. 禁止；阻止"
+  },
+  {
+    "english": "disclosure",
+    "chinese": "n. 揭露（的事情）"
+  },
+  {
+    "english": "judicial",
+    "chinese": "adj. 司法的；法庭的"
+  },
+  {
+    "english": "credible",
+    "chinese": "adj. 可信的；可行的"
+  },
+  {
+    "english": "reconcile",
+    "chinese": "v. 調和；使一致"
+  },
+  {
+    "english": "spice",
+    "chinese": "n. 香料"
+  },
+  {
+    "english": "import",
+    "chinese": "vt. 進口；輸入"
+  },
+  {
+    "english": "occasion",
+    "chinese": "n. 場合；時刻"
+  },
+  {
+    "english": "diner",
+    "chinese": "n. 用餐者；食客"
+  },
+  {
+    "english": "credit",
+    "chinese": "vt. 歸功"
+  },
+  {
+    "english": "resemble",
+    "chinese": "vt. 像；與……相似"
+  },
+  {
+    "english": "enjoyable",
+    "chinese": "adj. 令人愉快的；有趣味的"
+  },
+  {
+    "english": "flour",
+    "chinese": "n. 麵粉"
+  },
+  {
+    "english": "extremely",
+    "chinese": "adv. 極度地；非常"
+  },
+  {
+    "english": "playful",
+    "chinese": "adj. 愛玩耍的；活潑的"
+  },
+  {
+    "english": "palm",
+    "chinese": "n. 手掌；掌心"
+  },
+  {
+    "english": "transform",
+    "chinese": "vt. 使改變；使轉變"
+  },
+  {
+    "english": "contest",
+    "chinese": "n. 競賽；比賽"
+  },
+  {
+    "english": "appeal",
+    "chinese": "n. 吸引力；魅力"
+  },
+  {
+    "english": "possess",
+    "chinese": "vt. 擁有；具有"
+  },
+  {
+    "english": "insight",
+    "chinese": "n. 深刻見解；洞察力"
+  },
+  {
+    "english": "affection",
+    "chinese": "n. 喜愛；情感"
+  },
+  {
+    "english": "decline",
+    "chinese": "v. 拒絕；減少；衰落"
+  },
+  {
+    "english": "proposal",
+    "chinese": "n. 求婚"
+  },
+  {
+    "english": "courteous",
+    "chinese": "adj. 有禮貌的；謙恭的"
+  },
+  {
+    "english": "misunderstand",
+    "chinese": "vt. 誤解；誤會（三態 misunderstand-misunderstood-misunderstood）"
+  },
+  {
+    "english": "offend",
+    "chinese": "v. 冒犯；（使）不舒服"
+  },
+  {
+    "english": "insult",
+    "chinese": "vt. 侮辱；辱罵"
+  },
+  {
+    "english": "considerate",
+    "chinese": "adj. 體貼的；考慮周到的"
+  },
+  {
+    "english": "admiration",
+    "chinese": "n. 欣賞；欽佩"
+  },
+  {
+    "english": "scold",
+    "chinese": "vt. 責備；責罵"
+  },
+  {
+    "english": "thoughtful",
+    "chinese": "adj. 深思熟慮的；考慮周到的"
+  },
+  {
+    "english": "embarrass",
+    "chinese": "v. 使尷尬；使為難"
+  },
+  {
+    "english": "amends",
+    "chinese": "n. 賠罪；賠償（恆為複數）"
+  },
+  {
+    "english": "reflect on",
+    "chinese": "深思；反省；仔細考慮"
+  },
+  {
+    "english": "confess",
+    "chinese": "v. 坦承；供認"
+  },
+  {
+    "english": "eventually",
+    "chinese": "adv. 最後；終於"
+  },
+  {
+    "english": "influential",
+    "chinese": "adj. 具有影響力的；有權勢的"
+  },
+  {
+    "english": "era",
+    "chinese": "n. 時代；年代"
+  },
+  {
+    "english": "genre",
+    "chinese": "n. 類型；風格"
+  },
+  {
+    "english": "arrogant",
+    "chinese": "adj. 傲慢的；自大的"
+  },
+  {
+    "english": "interfere",
+    "chinese": "vi. 干涉；干預"
+  },
+  {
+    "english": "confidence",
+    "chinese": "n. 自信；信心；信任"
+  },
+  {
+    "english": "universal",
+    "chinese": "adj. 普遍的；共同的"
+  },
+  {
+    "english": "wit",
+    "chinese": "n. （言談）詼諧幽默"
+  },
+  {
+    "english": "subtle",
+    "chinese": "adj. 細微的；不易察覺的"
+  }
+]
